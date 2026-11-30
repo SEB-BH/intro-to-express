@@ -23,28 +23,4 @@ In this module, you'll discover the fundamentals of Express, one of the most pop
 
 📖 [Reference Materials](./references/README.md)
 
-## Internal
-
-### Prerequisites
-
-- Intro to Full-Stack Development
-- HTTP Request Response Cycle
-- Intro to Node
--
-
-### Course landing pages
-
-- [SEB - Software Engineering Bootcamp](https://ga-curriculum.github.io/intro-to-express/canvas-landing-pages/seb)
-- [Fallback](https://ga-curriculum.github.io/intro-to-express/canvas-landing-pages/fallback)
-
-### Resources
-
-✏️ [Instructor Guide](./internal-resources/instructor-guide.md)
-
-🎥 [Video Hub](./internal-resources/video-hub.md)
-
-🏗️ [Release Notes](./internal-resources/release-notes.md)
-
----
-
 **Find a 👾 bug 👾 or have suggestions? [Let us know](https://ga-curriculum.github.io/universal-resources-internal/module-feedback.html)!**
